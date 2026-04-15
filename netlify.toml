@@ -1,0 +1,12 @@
+[build]
+  command = "echo \"Static site ready for deployment\""
+  publish = "."
+
+[[context.production.plugins]]
+  package = "./plugins/netlify-plugin-indexnow"
+
+  [context.production.plugins.inputs]
+    site_url = "https://arturszczepanski.pl"
+    key = "6f2dc5b7-44c7-4b17-8e4d-2ad4d4a3f2bd"
+    key_file = "6f2dc5b7-44c7-4b17-8e4d-2ad4d4a3f2bd.txt"
+    urls = ["/"]
